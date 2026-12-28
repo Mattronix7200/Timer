@@ -18,7 +18,8 @@
 * **Internet:** Required only for auto-updates and email action execution.
 
 ## License
-Free viewing, downloading, and modification of this source code is permitted exclusively for private, educational, and non-commercial purposes.
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 Terms and Restrictions:
 
